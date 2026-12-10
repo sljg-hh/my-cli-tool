@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+attendance.json
+config.json
+dist/
+build/
+*.egg-info/
