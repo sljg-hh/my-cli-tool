@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "my-cli-tool"
+version = "0.1.0"
+description = "Compliant local attendance reminder and record CLI"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "sljg-hh"}]
+
+[project.scripts]
+my-cli = "my_cli.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
